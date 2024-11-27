@@ -2,8 +2,9 @@
 1. Find an issue in the to-do column of the [project board](https://github.com/orgs/Code-the-Dream-School/projects/44)
 2. Assign issue to yourself
 3. Move issue to the In Progress column
+4. Click create pull request from the issue in the project board.
 4. Checkout `main` branch on your local machine. `git pull` to ensure you have the latest version.
-5. Create new branch for your issue with a descriptive name.
+5. Create new branch for your issue with a descriptive name. (should be done automatically from web interface)
    * Feature-[Issue Number]-short-description-of-change
    * Bug-[Issue Number]-description-of-fixed-issue
    * (only for truly small clear changes…think typos) Fix-description-of-fix
